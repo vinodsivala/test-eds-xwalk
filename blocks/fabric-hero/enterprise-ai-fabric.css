@@ -136,7 +136,7 @@
 }
 
 /* Tablet */
-@media (max-width: 1024px) {
+@media (width <= 1024px) {
   .enterprise-ai-fabric-container {
     grid-template-columns: 1fr 1fr;
     padding: 45px 4%;
@@ -176,7 +176,7 @@
 }
 
 /* Mobile */
-@media (max-width: 767px) {
+@media (width <= 767px) {
   .enterprise-ai-fabric-container {
     grid-template-columns: 1fr;
     padding: 40px 22px;
@@ -235,7 +235,7 @@
 }
 
 /* Small mobile */
-@media (max-width: 400px) {
+@media (width <= 400px) {
   .enterprise-ai-fabric-container {
     padding: 30px 16px;
   }
