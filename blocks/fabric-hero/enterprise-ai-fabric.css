@@ -1,0 +1,256 @@
+
+/* Main block */
+.enterprise-ai-fabric {
+  width: 100%;
+  background: #faf9fc;
+  overflow: hidden;
+}
+
+/* Main container */
+.enterprise-ai-fabric-container {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  max-width: 1500px;
+  min-height: 650px;
+  margin: 0 auto;
+  padding: 55px 7%;
+  gap: 35px;
+}
+
+/* Left content */
+.enterprise-ai-fabric-content {
+  width: 100%;
+  max-width: 700px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Heading */
+.enterprise-ai-fabric-title {
+  margin: 0 0 48px;
+  font-size: clamp(42px, 4.2vw, 76px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  color: #080808;
+}
+
+.enterprise-ai-fabric-title .heading-highlight {
+  display: block;
+  color: #7665a5;
+}
+
+/* Feature list */
+.enterprise-ai-fabric-features {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-bottom: 38px;
+}
+
+/* Individual feature */
+.enterprise-ai-feature {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Icon circle */
+.enterprise-ai-feature-icon {
+  display: flex;
+  flex: 0 0 110px;
+  width: 110px;
+  height: 110px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dedbe5;
+  border-radius: 50%;
+  background: #fff;
+  color: #7665a5;
+}
+
+.enterprise-ai-feature-icon svg {
+  width: 53px;
+  height: 53px;
+}
+
+/* Feature description */
+.enterprise-ai-feature-text {
+  flex: 1;
+}
+
+.enterprise-ai-feature-description {
+  margin: 0;
+  font-size: clamp(18px, 1.55vw, 28px);
+  line-height: 1.15;
+  color: #292631;
+  font-weight: 400;
+}
+
+/* CTA button */
+.enterprise-ai-fabric-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 275px;
+  min-height: 68px;
+  padding: 16px 35px;
+  border-radius: 50px;
+  background: #302b40;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.enterprise-ai-fabric-button:hover {
+  background: #7562a5;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.enterprise-ai-fabric-button:focus-visible {
+  outline: 3px solid #7665a5;
+  outline-offset: 4px;
+}
+
+/* Right illustration */
+.enterprise-ai-fabric-visual {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.enterprise-ai-fabric-image {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .enterprise-ai-fabric-container {
+    grid-template-columns: 1fr 1fr;
+    padding: 45px 4%;
+    gap: 20px;
+    min-height: 550px;
+  }
+
+  .enterprise-ai-fabric-title {
+    font-size: 48px;
+    margin-bottom: 35px;
+  }
+
+  .enterprise-ai-feature {
+    gap: 18px;
+  }
+
+  .enterprise-ai-feature-icon {
+    flex-basis: 80px;
+    width: 80px;
+    height: 80px;
+  }
+
+  .enterprise-ai-feature-icon svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .enterprise-ai-feature-description {
+    font-size: 19px;
+  }
+
+  .enterprise-ai-fabric-button {
+    min-width: 220px;
+    min-height: 58px;
+    font-size: 19px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .enterprise-ai-fabric-container {
+    grid-template-columns: 1fr;
+    padding: 40px 22px;
+    gap: 30px;
+  }
+
+  .enterprise-ai-fabric-content {
+    max-width: 100%;
+  }
+
+  .enterprise-ai-fabric-title {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -1px;
+    margin-bottom: 30px;
+  }
+
+  .enterprise-ai-fabric-features {
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+
+  .enterprise-ai-feature {
+    gap: 18px;
+  }
+
+  .enterprise-ai-feature-icon {
+    flex-basis: 68px;
+    width: 68px;
+    height: 68px;
+  }
+
+  .enterprise-ai-feature-icon svg {
+    width: 35px;
+    height: 35px;
+  }
+
+  .enterprise-ai-feature-description {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .enterprise-ai-fabric-button {
+    min-width: 200px;
+    min-height: 55px;
+    padding: 13px 25px;
+    font-size: 18px;
+  }
+
+  .enterprise-ai-fabric-visual {
+    width: 100%;
+  }
+
+  .enterprise-ai-fabric-image {
+    max-width: 100%;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 400px) {
+  .enterprise-ai-fabric-container {
+    padding: 30px 16px;
+  }
+
+  .enterprise-ai-fabric-title {
+    font-size: 34px;
+  }
+
+  .enterprise-ai-feature-icon {
+    flex-basis: 58px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .enterprise-ai-feature {
+    gap: 13px;
+  }
+}

@@ -159,6 +159,24 @@
           }
         },
         {
+          "title": "Enterprise AI Fabric",
+          "id": "enterprise-ai-fabric",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Enterprise AI Fabric",
+                  "model": "enterprise-ai-fabric",
+                  "textContent_text": "<h1>ENTERPRISE AI FABRIC</h1><p>Vation's Enterprise AI Fabric is built to take pilots to production.</p><p>Deploy a single Enterprise AI Fabric and tap into ready-to-use AI agents across every business function.</p>",
+                  "textContent_cta": "/",
+                  "textContent_ctaText": "Explore Now"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Fragment",
           "id": "fragment",
           "plugins": {

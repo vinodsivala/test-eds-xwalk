@@ -221,6 +221,37 @@
     ]
   },
   {
+    "id": "enterprise-ai-fabric",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Hero Illustration",
+        "multi": false
+      },
+      {
+        "component": "richtext",
+        "name": "textContent_text",
+        "label": "Heading and Feature Content",
+        "valueType": "string",
+        "required": true
+      },
+      {
+        "component": "aem-content",
+        "name": "textContent_cta",
+        "label": "Button Link",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "textContent_ctaText",
+        "label": "Button Text",
+        "valueType": "string"
+      }
+    ]
+  },
+  {
     "id": "fragment",
     "fields": [
       {
