@@ -39,7 +39,7 @@
 
 
 /* =========================================
-   ENTERPRISE AI FABRIC - MAIN LAYOUT
+   ENTERPRISE AI FABRIC
 ========================================= */
 
 .ai-fabric {
@@ -47,6 +47,27 @@
   padding: 45px 0;
   overflow: hidden;
 }
+
+
+/* =========================================
+   FEATURE COLUMNS GRID
+========================================= */
+
+.ai-fabric .ai-fabric-feature-columns > div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.ai-fabric .ai-fabric-feature-columns {
+  margin-bottom: 30px;
+}
+
+
+/* =========================================
+   MAIN AI FABRIC LAYOUT
+========================================= */
 
 .ai-fabric .ai-fabric-main-columns {
   max-width: 1500px;
@@ -62,6 +83,54 @@
 
 .ai-fabric .ai-fabric-main-columns > div > div {
   min-width: 0;
+}
+
+
+/* =========================================
+   FEATURE ICON COLUMN
+========================================= */
+
+.ai-fabric .ai-fabric-feature-columns
+.columns-img-col {
+  width: 110px;
+  height: 110px;
+  min-width: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dedbe5;
+  border-radius: 50%;
+  background: #fff;
+  order: 0;
+}
+
+
+/* =========================================
+   FEATURE ICON IMAGE
+========================================= */
+
+.ai-fabric .ai-fabric-feature-columns
+.columns-img-col img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+
+/* =========================================
+   FEATURE DESCRIPTION
+========================================= */
+
+.ai-fabric .ai-fabric-feature-columns
+> div > div:not(.columns-img-col) {
+  order: 1;
+}
+
+.ai-fabric .ai-fabric-feature-columns p {
+  margin: 0;
+  color: #292631;
+  font-size: 23px;
+  line-height: 1.2;
 }
 
 
@@ -83,61 +152,6 @@
 .ai-fabric .ai-fabric-main-columns h1 strong,
 .ai-fabric .ai-fabric-main-columns h2 strong {
   color: #7665a5;
-}
-
-
-/* =========================================
-   NESTED FEATURE COLUMNS
-========================================= */
-
-.ai-fabric .ai-fabric-feature-columns {
-  margin-bottom: 30px;
-}
-
-.ai-fabric .ai-fabric-feature-columns > div {
-  display: grid;
-  grid-template-columns: 110px 1fr;
-  align-items: center;
-  gap: 30px;
-}
-
-/* Icon column */
-
-.ai-fabric .ai-fabric-feature-columns
-.columns-img-col {
-  width: 110px;
-  height: 110px;
-  min-width: 110px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #dedbe5;
-  border-radius: 50%;
-  background: #fff;
-  order: 0;
-}
-
-/* Icon image */
-
-.ai-fabric .ai-fabric-feature-columns
-.columns-img-col img {
-  width: 55px;
-  height: 55px;
-  object-fit: contain;
-}
-
-/* Description */
-
-.ai-fabric .ai-fabric-feature-columns
-> div > div:not(.columns-img-col) {
-  order: 1;
-}
-
-.ai-fabric .ai-fabric-feature-columns p {
-  margin: 0;
-  color: #292631;
-  font-size: 23px;
-  line-height: 1.2;
 }
 
 
