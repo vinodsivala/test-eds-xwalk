@@ -1,3 +1,4 @@
+
 {
   "definitions": [
     {
@@ -50,7 +51,8 @@
         "text",
         "image",
         "button",
-        "title"
+        "title",
+        "columns"
       ]
     }
   ]
